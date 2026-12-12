@@ -1,11 +1,11 @@
 {	
-	"titlex": -150,
-	"titley": -100,
-	"startx": 100,
-	"starty": 576,
-	"gfx": 512,
+	"titlex": 280,
+	"titley": 150,
+	"startx": 30,
+	"starty": 626,
+	"gfx": 511232,
 	"gfy": 40,
-	"backgroundSprite": "",
+	"backgroundSprite": "fundo",
 	"bpm": 102,
 	
 	"animation": "gfDance",
